@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+
+* {
+    font-family: "Roboto", sans-serif;
+}
+
+.loginbtn:hover {
+    background-color: blue;
+    color: white;
+
+  
+    .rotate {
+        transform: rotate(180deg);
+        transition: transform;
+        transition-duration: 500ms;
+    }
+
+
+}
+
