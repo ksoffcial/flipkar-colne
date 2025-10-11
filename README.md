@@ -1,12 +1,26 @@
-# React + Vite
+# 🛍️ Flipkart UI Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A **Flipkart-inspired UI clone** built using **React.js**.  
+This project focuses on **frontend design only** — built to replicate Flipkart’s clean and modern shopping interface with reusable React components.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- Responsive and modern Flipkart-style layout  
+- Product cards, navigation bar, and category sections  
+- Interactive carousel/banner  
+- Reusable and modular React components  
+- Fully UI-based — no backend or API integration  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+- **React.js** — frontend library  
+- **CSS / Tailwind CSS** — styling  
+- **React Router Dom** — for page navigation  
+- **Vite** — build tool  
+
+---
+
